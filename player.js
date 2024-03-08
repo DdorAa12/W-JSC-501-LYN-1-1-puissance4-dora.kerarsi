@@ -1,4 +1,4 @@
-
+import { Winner } from "./winner.js";
 export class Player {
 
 
@@ -21,6 +21,7 @@ export class Player {
                         if (elem.dataset.x === element.dataset.x) {
                             if (elem.style.backgroundColor === "white") {
                                 elem.style.backgroundColor = color;
+                                let Test = new Winner(elem.dataset, elem, color);
                                 exit;
                             }
                         }
